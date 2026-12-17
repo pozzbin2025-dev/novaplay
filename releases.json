@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
+  "githubRepo": "pozzbin2025-dev/novaplay",
+  "packages": {
+    "full": {
+      "size": "1,085.9 MB",
+      "sha256": "B04D9DCE857ABB238F32D7AEEA0E5377F1CC9A547BB5A12C047228FDA9FA92FE",
+      "directUrl": "",
+      "fileName": "NovaPlay-Setup-1.0.0-win-x64.exe"
+    },
+    "portable": {
+      "size": "1,218.8 MB",
+      "sha256": "F356A3EB754EA3A3DCF1E16289F377E7A2DF9F61FBC52B899EAE665BC94C8DDF",
+      "directUrl": "",
+      "fileName": "NovaPlay-Portable-1.0.0-win-x64.zip"
+    },
+    "lite": {
+      "size": "181.0 MB",
+      "sha256": "6BF777BAD459D194210DA405512387F2BD3D005596CD487975081261E8F90D70",
+      "directUrl": "",
+      "fileName": "NovaPlay-Lite-Setup-1.0.0-win-x64.exe"
+    }
+  },
+  "releaseDate": "2026-12-17"
+}

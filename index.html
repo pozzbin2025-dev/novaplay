@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaPlay — Android Emulator for Windows</title>
+  <meta name="description" content="NovaPlay — Fast, standalone Android Emulator for Windows with WHPX hardware acceleration, VirGL 3D, Multi-Instance Manager, and Khmer/English UI." />
+  <link rel="icon" type="image/svg+xml" href="novaplay-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="novaplay-logo.svg" alt="NovaPlay Logo" />
+        <span>NovaPlay</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#download" data-i18n="nav_download">ទាញយក</a>
+        <a href="#features" data-i18n="nav_features">មុខងារ</a>
+        <a href="#requirements" data-i18n="nav_requirements">តម្រូវការម៉ាស៊ីន</a>
+        <a href="#guide" data-i18n="nav_guide">របៀបដំឡើង</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">
+          🌐 <span id="langLabel">English</span>
+        </button>
+        <a href="#download" class="btn btn-primary btn-sm" data-i18n="nav_cta">ទាញយកឥឡូវនេះ</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span id="versionBadge">v1.0.0 • Windows 10 / 11 (64-bit)</span>
+        </div>
+        <h1 data-i18n-html="hero_title">
+          កម្មវិធី <span class="accent">NovaPlay</span> សម្រាប់លេង Android លើកុំព្យូទ័រ
+        </h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          ដំណើរការឯករាជ្យ ១០០% លើ Windows ដោយប្រើ WHPX + VirGL 3D មាន Multi-Instance, Keymapping សម្រាប់ហ្គេម និងគាំទ្រភាសាខ្មែរ។
+        </p>
+        <div class="hero-cta">
+          <a id="heroDownloadBtn" href="#download" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="hero_btn_primary">ទាញយក NovaPlay (Full)</span>
+          </a>
+          <a href="#download" class="btn btn-secondary" data-i18n="hero_btn_secondary">
+            មើលជម្រើសទាញយកទាំងអស់
+          </a>
+        </div>
+        <p class="hero-meta" id="heroMeta">
+          Windows 10 / 11 (x64) • Free • No Extra Emulator Required
+        </p>
+
+        <!-- Window Preview -->
+        <div class="emulator-mockup" aria-label="NovaPlay interface preview">
+          <div class="mockup-titlebar">
+            <div class="mockup-title-left">
+              <img src="novaplay-logo.svg" alt="" />
+              <strong>NovaPlay</strong>
+              <span>NovaPlay Main</span>
+            </div>
+            <div class="mockup-stats">
+              <span>WHPX</span>
+              <span>VirGL ES 3.1</span>
+              <span>60 FPS</span>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-screen">
+              <svg class="angkor-svg" viewBox="0 0 360 175" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="#00D4FF" d="M 180,10 C 184,18 190,28 192,40 L 196,42 L 194,48 L 199,51 L 197,58 L 203,62 L 201,71 L 207,75 L 207,108 L 153,108 L 153,75 L 159,71 L 157,62 L 163,58 L 161,51 L 166,48 L 164,42 L 168,40 C 170,28 176,18 180,10 Z"/>
+                <path fill="#00D4FF" opacity="0.90" d="M 122,34 C 125,41 130,49 131,58 L 134,60 L 133,66 L 137,69 L 136,77 L 140,81 L 140,108 L 104,108 L 104,81 L 108,77 L 107,69 L 111,66 L 110,60 L 113,58 C 114,49 119,41 122,34 Z"/>
+                <path fill="#00D4FF" opacity="0.90" d="M 238,34 C 241,41 246,49 247,58 L 250,60 L 249,66 L 253,69 L 252,77 L 256,81 L 256,108 L 220,108 L 220,81 L 224,77 L 223,69 L 227,66 L 226,60 L 229,58 C 230,49 235,41 238,34 Z"/>
+                <path fill="#00D4FF" opacity="0.78" d="M 72,52 C 75,58 79,65 80,73 L 83,75 L 82,81 L 86,84 L 86,108 L 58,108 L 58,84 L 62,81 L 61,75 L 64,73 C 65,65 69,58 72,52 Z"/>
+                <path fill="#00D4FF" opacity="0.78" d="M 288,52 C 291,58 295,65 296,73 L 299,75 L 298,81 L 302,84 L 302,108 L 274,108 L 274,84 L 278,81 L 277,75 L 280,73 C 281,65 285,58 288,52 Z"/>
+                <path fill="#00D4FF" opacity="0.88" d="M 42,104 H 318 V 116 H 330 V 126 H 30 V 116 H 42 Z"/>
+                <path fill="#00D4FF" opacity="0.65" d="M 20,127 H 340 V 133 H 20 Z"/>
+                <path fill="#17181C" d="M 171,126 V 105 C 171,99 175,95 180,95 C 185,95 189,99 189,105 V 126 Z"/>
+                <rect x="10" y="138" width="340" height="1.5" fill="#00D4FF" opacity="0.45"/>
+                <rect x="46" y="144" width="268" height="2" rx="1" fill="#00D4FF" opacity="0.28"/>
+                <rect x="84" y="151" width="192" height="2" rx="1" fill="#00D4FF" opacity="0.20"/>
+                <rect x="124" y="158" width="112" height="2" rx="1" fill="#00D4FF" opacity="0.14"/>
+                <rect x="152" y="165" width="56" height="1.5" rx="1" fill="#00D4FF" opacity="0.09"/>
+              </svg>
+              <div class="mockup-app-name">NovaPlay</div>
+              <div class="mockup-status" data-i18n="mockup_status">រួចរាល់សម្រាប់លេង — Auto-Start Android 9</div>
+              <div class="mockup-progress"><div class="mockup-progress-fill"></div></div>
+            </div>
+            <div class="mockup-toolbar" aria-hidden="true">
+              <div class="mockup-tool-group">
+                <span class="mockup-tool-icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h12M2 12h12"/></svg></span>
+                <span class="mockup-tool-icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="4" width="13" height="8" rx="1.5"/><path d="M4 7h2M7 7h2M10 7h2M5 10h6"/></svg></span>
+                <span class="mockup-tool-icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 6h3l4-3v10l-4-3H2zM11 8h4M13 6v4"/></svg></span>
+                <span class="mockup-tool-icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+                <span class="mockup-tool-icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg></span>
+              </div>
+              <div class="mockup-tool-group">
+                <span>◁</span>
+                <span>○</span>
+                <span>▢</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="dl_title">ទាញយក NovaPlay សម្រាប់ Windows</h2>
+          <p data-i18n="dl_sub">ជ្រើសរើសកញ្ចប់ដែលសាកសមនឹងអ្នក។ គ្រប់កញ្ចប់ទាំងអស់មានផ្ទៀងផ្ទាត់ SHA-256 ត្រឹមត្រូវ។</p>
+        </div>
+
+        <div class="download-grid">
+          <!-- Full Installer -->
+          <article class="download-card featured">
+            <span class="card-tag" data-i18n="dl_recommended">ណែនាំ (Offline ពេញលេញ)</span>
+            <h3 data-i18n="dl_full_name">Full Installer (.exe)</h3>
+            <p class="download-desc" data-i18n="dl_full_desc">
+              មានភ្ជាប់ Android Image ស្រាប់។ ដំឡើងរួចបើកលេងបានភ្លាម មិនបាច់ទាញយកបន្ថែមពេលបើកលើកដំបូងទេ។
+            </p>
+            <div class="file-meta">
+              <span id="fullFileName">NovaPlay-Setup-1.0.0-win-x64.exe</span>
+              <span class="file-size" id="fullSize">1,085.9 MB</span>
+            </div>
+            <div class="sha-row">
+              <span class="sha-text" id="fullSha">SHA-256: ...</span>
+              <button class="copy-btn" type="button" data-copy="full" data-i18n="copy_sha">ចម្លង</button>
+            </div>
+            <a id="btnDownloadFull" href="#" class="btn btn-primary" data-i18n="dl_btn_full">
+              ទាញយក Full Installer
+            </a>
+          </article>
+
+          <!-- Lite Installer -->
+          <article class="download-card">
+            <span class="card-tag muted" data-i18n="dl_lite_tag">ទំហំតូច រហ័ស</span>
+            <h3 data-i18n="dl_lite_name">Lite Installer (.exe)</h3>
+            <p class="download-desc" data-i18n="dl_lite_desc">
+              កញ្ចប់តូចងាយទាញយក។ កម្មវិធីនឹងទាញយក Android Image ដោយស្វ័យប្រវត្តិពេលបើកប្រើលើកដំបូង។
+            </p>
+            <div class="file-meta">
+              <span id="liteFileName">NovaPlay-Lite-Setup-1.0.0-win-x64.exe</span>
+              <span class="file-size" id="liteSize">181.0 MB</span>
+            </div>
+            <div class="sha-row">
+              <span class="sha-text" id="liteSha">SHA-256: ...</span>
+              <button class="copy-btn" type="button" data-copy="lite" data-i18n="copy_sha">ចម្លង</button>
+            </div>
+            <a id="btnDownloadLite" href="#" class="btn btn-secondary" data-i18n="dl_btn_lite">
+              ទាញយក Lite Installer
+            </a>
+          </article>
+
+          <!-- Portable ZIP -->
+          <article class="download-card">
+            <span class="card-tag muted" data-i18n="dl_portable_tag">មិនបាច់ដំឡើង</span>
+            <h3 data-i18n="dl_portable_name">Portable Edition (.zip)</h3>
+            <p class="download-desc" data-i18n="dl_portable_desc">
+              ពន្លា file ZIP រួចចុចបើក NovaPlay.exe ប្រើបានភ្លាម អាចទុកលើ USB ឬ Drive D/E បាន។
+            </p>
+            <div class="file-meta">
+              <span id="portableFileName">NovaPlay-Portable-1.0.0-win-x64.zip</span>
+              <span class="file-size" id="portableSize">1,218.8 MB</span>
+            </div>
+            <div class="sha-row">
+              <span class="sha-text" id="portableSha">SHA-256: ...</span>
+              <button class="copy-btn" type="button" data-copy="portable" data-i18n="copy_sha">ចម្លង</button>
+            </div>
+            <a id="btnDownloadPortable" href="#" class="btn btn-secondary" data-i18n="dl_btn_portable">
+              ទាញយក Portable ZIP
+            </a>
+          </article>
+        </div>
+
+        <div id="setupNotice" class="setup-notice"></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="feat_title">មុខងារសំខាន់ៗរបស់ NovaPlay</h2>
+          <p data-i18n="feat_sub">រចនាឡើងឱ្យស្រាល រលូន និងងាយស្រួលប្រើសម្រាប់ទាំងការលេងហ្គេម និងការសាកល្បងកម្មវិធី។</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3 data-i18n="f1_title">បង្កើនល្បឿន WHPX & VirGL 3D</h3>
+            <p data-i18n="f1_desc">ប្រើ Windows Hypervisor Platform និង OpenGL ES 3.1 ដើម្បីដំណើរការហ្គេម និងកម្មវិធីបានរលូន។</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="14" height="11" rx="2"/><path d="M8 21h12a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/></svg></div>
+            <h3 data-i18n="f2_title">Multi-Instance Manager</h3>
+            <p data-i18n="f2_desc">បង្កើត Clone ចាត់ជា Group និងបើកអេក្រង់ Android ច្រើនព្រមគ្នា ដោយទិន្នន័យដាច់ដោយឡែកពីគ្នា។</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></div>
+            <h3 data-i18n="f3_title">Keymapping & Mouse-Look</h3>
+            <p data-i18n="f3_desc">កំណត់ប៊ូតុង WASD, Tap, Swipe និង Aim ដោយប្រើ Mouse ព្រមទាំងរក្សាទុក Profile តាមហ្គេមនីមួយៗ។</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+            <h3 data-i18n="f4_title">ដំឡើង APK / XAPK / OBB ងាយៗ</h3>
+            <p data-i18n="f4_desc">អូសទម្លាក់ file ចូលផ្ទាំងកម្មវិធី ឬទាញយកផ្ទាល់ពី Nova Store និង Google Play ដោយស្វ័យប្រវត្តិ។</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+            <h3 data-i18n="f5_title">Wi-Fi & សំឡេងពេញលេញ</h3>
+            <p data-i18n="f5_desc">ភ្ជាប់អ៊ីនធឺណិតដោយស្វ័យប្រវត្តិ (VirtWifi) មានសំឡេងច្បាស់ Sync ល្អ និង Copy/Paste រវាង Windows និង Android។</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3 data-i18n="f6_title">គាំទ្រភាសាខ្មែរ និងអង់គ្លេស</h3>
+            <p data-i18n="f6_desc">ផ្ទាំងកម្មវិធីទំនើប Dark Theme ងាយមើល និងអាចប្តូរភាសាខ្មែរ ឬអង់គ្លេសបានគ្រប់ពេលក្នុង Settings។</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Requirements -->
+    <section id="requirements">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="req_title">តម្រូវការប្រព័ន្ធកុំព្យូទ័រ</h2>
+          <p data-i18n="req_sub">ពិនិត្យលក្ខណៈកុំព្យូទ័ររបស់អ្នកមុនពេលដំឡើង ដើម្បីទទួលបានដំណើរការល្អបំផុត។</p>
+        </div>
+
+        <div class="req-table-wrap">
+          <table class="req-table">
+            <thead>
+              <tr>
+                <th data-i18n="req_col_part">ផ្នែក</th>
+                <th data-i18n="req_col_min">អប្បបរមា (Minimum)</th>
+                <th data-i18n="req_col_rec">ណែនាំ (Recommended)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="req_os">ប្រព័ន្ធប្រតិបត្តិការ</td>
+                <td>Windows 10 (64-bit)</td>
+                <td>Windows 10 / 11 (64-bit)</td>
+              </tr>
+              <tr>
+                <td data-i18n="req_cpu">ស៊ីភីយូ (CPU)</td>
+                <td data-i18n="req_cpu_min">Intel ឬ AMD 2 Cores (បើក VT-x / AMD-V)</td>
+                <td data-i18n="req_cpu_rec">Intel Core i3 / Ryzen 3 4+ Cores (បើក WHPX)</td>
+              </tr>
+              <tr>
+                <td data-i18n="req_ram">រ៉េម (RAM)</td>
+                <td>4 GB</td>
+                <td>8 GB – 16 GB</td>
+              </tr>
+              <tr>
+                <td data-i18n="req_disk">ទំហំផ្ទុក (Storage)</td>
+                <td>5 GB Free Space</td>
+                <td>10 GB+ SSD</td>
+              </tr>
+              <tr>
+                <td data-i18n="req_gpu">ក្រាហ្វិក (GPU)</td>
+                <td>OpenGL 3.0+</td>
+                <td>Dedicated GPU (OpenGL ES 3.1 / VirGL)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Guide -->
+    <section id="guide">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="guide_title">របៀបដំឡើងក្នុង ៣ ជំហានងាយៗ</h2>
+          <p data-i18n="guide_sub">មិនបាច់កំណត់អ្វីស្មុគស្មាញ — ដំឡើងរួចបើកលេងបានភ្លាម។</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="s1_title">ទាញយកកម្មវិធី</h3>
+            <p data-i18n="s1_desc">ចុចទាញយក Full Installer (.exe) ឬ Portable (.zip) ពីផ្នែក Download ខាងលើ។</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="s2_title">ដំឡើង និងបើក NovaPlay</h3>
+            <p data-i18n="s2_desc">ចុចពីរដងលើ file .exe ដើម្បីដំឡើង រួចបើក NovaPlay — Android នឹងចាប់ផ្តើមដោយស្វ័យប្រវត្តិ។</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="s3_title">ដំឡើងហ្គេម និងរីករាយ</h3>
+            <p data-i18n="s3_desc">អូសទម្លាក់ APK/XAPK ឬប្រើ Store ខាងក្នុង ហើយកំណត់ Keymap (F9) តាមចិត្ត។</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> <strong>NovaPlay</strong>. <span data-i18n="footer_note">បង្កើតឡើងដោយប្រើប្រាស់បច្ចេកវិទ្យា Open-Source (QEMU, Android-x86, ADB).</span></div>
+      <div>
+        <a id="githubLink" href="#download" target="_blank" rel="noopener">GitHub Releases</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
